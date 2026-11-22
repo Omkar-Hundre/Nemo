@@ -94,6 +94,13 @@ app.add_typer(daemon_app, name="daemon")
 app.add_typer(worker_app, name="worker")
 app.add_typer(history_app, name="history")
 
+# Nemo Autonomous DevOps, Cloud, Database & SRE Subsystems
+from nemo.cli.devops import cloud_app, db_app, test_app, watch_cmd_handler
+app.add_typer(cloud_app, name="cloud")
+app.add_typer(db_app, name="db")
+app.add_typer(test_app, name="test")
+app.command("watch", help="Supervise running servers, catch tracebacks in real-time and diagnose root causes.")(watch_cmd_handler)
+
 console = Console()
 session_mgr = SessionManager()
 memory_repo = MemoryRepository()
@@ -1383,6 +1390,7 @@ def main() -> None:
         "chat", "setup", "version", "status", "doctor", "run", "daemon",
         "sessions", "memory", "project", "index", "ide", "worker", "task",
         "history", "resume", "voice", "avatar", "undo", "productive", "remote", "stream",
+        "cloud", "db", "watch", "test",
         "dependencies", "verify", "diagnose", "ask", "remember",
         "--help", "-h", "--version", "-v",
     }
