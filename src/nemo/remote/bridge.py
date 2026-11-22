@@ -167,19 +167,6 @@ class NemoRemoteBridge:
                     self.on_task_complete(task)
                 return task
 
-        # Fast path 2: Open WebRTC Presenter on PC Screen
-        if any(w in prompt_lower for w in ("open presenter", "start presenter", "start stream", "stream screen", "open screen stream")):
-            import webbrowser
-            presenter_file = Path(__file__).resolve().parent / "presenter.html"
-            webbrowser.open(presenter_file.as_uri())
-            final_answer = "Opened WebRTC Broadcaster on laptop. Select 'Entire Screen' to stream to phone."
-            self.update_task_status(task_id, status="completed", result=final_answer)
-            task["status"] = "completed"
-            task["result"] = final_answer
-            if self.on_task_complete:
-                self.on_task_complete(task)
-            return task
-
         try:
             orchestrator = AgentOrchestrator()
             state = await orchestrator.run(objective=prompt)
