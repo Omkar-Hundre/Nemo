@@ -1,7 +1,7 @@
 [project]
-name = "nemo"
+name = "nemo-devops"
 version = "0.1.0"
-description = "AI-Native Developer Operating Environment"
+description = "AI-Native Autonomous DevOps & Reliability Engineering CLI Agent"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -33,6 +33,7 @@ dependencies = [
 
 [project.scripts]
 nemo = "nemo.cli.main:main"
+nemo-devops = "nemo.cli.main:main"
 
 [build-system]
 requires = ["hatchling"]

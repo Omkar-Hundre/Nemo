@@ -4,8 +4,8 @@
   "description": "AI-Native Autonomous DevOps, Infrastructure & SRE Reliability Engineering CLI Agent",
   "main": "./bin/nemo.js",
   "bin": {
-    "nemo": "./bin/nemo.js",
-    "nemo-devops": "./bin/nemo.js"
+    "nemo": "bin/nemo.js",
+    "nemo-devops": "bin/nemo.js"
   },
   "files": [
     "bin",
