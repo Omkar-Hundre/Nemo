@@ -1,0 +1,39 @@
+{
+  "name": "nemo-devops",
+  "version": "0.1.0",
+  "description": "AI-Native Autonomous DevOps, Infrastructure & SRE Reliability Engineering CLI Agent",
+  "main": "./bin/nemo.js",
+  "bin": {
+    "nemo": "./bin/nemo.js",
+    "nemo-devops": "./bin/nemo.js"
+  },
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "keywords": [
+    "devops",
+    "ai-agent",
+    "sre",
+    "aws",
+    "supabase",
+    "database",
+    "stress-testing",
+    "load-balancing",
+    "threshold-testing",
+    "cli"
+  ],
+  "author": "Omkar Hundre <hundreomkar7@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Omkar-Hundre/Nemo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Omkar-Hundre/Nemo/issues"
+  },
+  "homepage": "https://github.com/Omkar-Hundre/Nemo#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
